@@ -1,0 +1,378 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "SUSE Mono", sans-serif;
+
+}
+a{
+    text-decoration: none;
+    color: white;
+}
+
+header{
+    background-color: rgb(102, 165, 247);
+    text-align: center;
+}
+.center{
+    max-width: 1280px;
+    margin: 0 auto;
+    padding: 0 2%;
+    display: flex;
+    flex-wrap: wrap;
+}
+
+
+.logo{
+    text-align: left;
+    width: 50%;
+}
+
+.logo h1{
+    color: white;
+}
+.logo a{
+    color: white;
+    text-decoration: none;
+}
+
+.form-search{
+    width: 50%;
+    text-align: right;
+}
+.form-search form{
+    position: relative;
+    max-width: 200px;
+    display: inline-block;
+}
+.form-search i{
+    position: absolute;
+    left: 10px;
+    top: 12px;
+
+}
+
+.form-search input{
+    margin-top: 10px;
+    height: 20px;
+    width: 100%;
+    border: 0;
+    color: white;
+    background-color: rgb(130, 174, 255);
+    padding-left: 40px;
+    border-radius: 10px;
+}
+
+::placeholder{
+    color: white;
+    opacity: 1;
+
+}
+:-ms-input-placeholder{
+    color: white;
+}
+::-ms-input-placeholder{
+    color:white;
+}
+
+
+section.noticia-destaque{
+    padding: 40px 0;
+
+}
+
+section.noticia-destaque > .center{
+    max-width: 960px;
+
+
+}
+
+.img-destaque {
+    width: 100%;
+    position: relative;
+    left: 20%;
+}
+
+
+.img-destaque img{
+    width: 60%;
+    border-radius: 10px;
+
+}
+
+.title-destaque-descricao{
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    padding: 10px;
+    max-width: 600px;
+    color: white;
+    z-index: 2;
+}
+.title-destaque-descricao h2{
+    font-size: 50px;
+}
+
+.title-destaque-descricao p{
+    font-weight: lighter;
+}
+
+.overlay-destaque{
+    border-radius: 10px;
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 60%;
+    height: 99%;
+    background-color: rgb(0, 0, 0, 0.4);
+    z-index: 1;
+
+}
+
+section.outras-noticias{
+    background-color: rgb(223, 230, 227);
+    padding: 30px 20px;
+    text-align: center;
+}
+
+section.outras-noticias h2{
+    font-size: 30px;
+}
+
+.ultimas{
+    width: 60%;
+    height: 100%;
+    display: flex;
+    padding: 0 10px;
+    margin: 0 10%;
+    background-color: #ffffff;
+}
+
+
+.mais-lidas{
+    width: 100%;
+    background-color: rgb(255, 255, 255);
+}
+
+.mais-lidas h3{
+    background-color: rgb(45, 45, 240);
+    color: white;
+    text-align: center;
+    padding: 10px 9px;
+    border-top-left-radius: 10px;
+    border-top-right-radius: 10px;
+}
+
+.box-ultimas-single{
+    width: 49%;
+    margin-right: 2%;
+    background-color: white ;
+    padding-bottom: 20px;
+    height: 100%;
+    text-align: left;
+    border-top-left-radius: 10px;
+    border-top-right-radius: 10px;
+}
+
+.box-ultimas-single img{
+    width: 100%;
+    border-top-left-radius: 10px;
+    border-top-right-radius: 10px;
+}
+
+.box-ultimas-single h3{
+    color: rgb(136, 83, 39);
+    font-size: 10PX;
+    margin: 5PX 0;
+
+}
+.box-ultimas-single h2{
+    color: rgb(23, 23, 24);
+    font-size: 22px !important;
+}
+.box-ultimas-single p{
+    color: rgb(23, 23, 24);
+    font-size: 10px !important;
+    margin: 20px 0 0 0;
+}
+
+.box-ultimas-single a{
+    display: block;
+    text-decoration: none;
+    color: aqua;
+    margin-top: 20px;
+    font-size: 11px;
+}
+
+.conteudo-noticia-single{
+    padding: 20px;
+}
+
+.conteudo-noticias-single{
+    padding: 20px;
+}
+
+.mais-lidas-noticias-single{
+    display: flex;
+    padding: 20px;
+    text-align: left;
+    width: 30%;
+    /* flex-direction: row;
+    align-items: flex-start; */
+    /* text-align: center; */
+}
+.texto-mais-lidas-single{
+    /* flex: 1; */
+
+    width: 66.6%;
+}
+
+.mais-lidas-noticias-single img{
+    /* width: 33.3% !important;
+    height: 20% !important; */
+    padding: 0 20px;
+}
+
+.texto-mais-lidas-single h4{
+    color:#40BE65;
+}
+
+.texto-mais-lidas-single p{
+    color:#4d4d4d;
+}
+
+.texto-mais-lidas-single a{
+    display: block;
+    text-decoration: none;
+    color: rgb(0, 211, 211);
+    margin-top: 20px;
+    font-size: 11px;
+}
+
+footer{
+    background-color: rgb(0, 225, 255);
+    color: white;
+    padding: 20px 0;
+    text-align: center;
+    font-weight: bolder;
+}
+
+section.noticias{
+    padding: 20px 0;
+    background-color: #EAEAEA;
+}
+
+.noticias-single{
+
+    padding: 20px 0;
+    background-color: white;
+    border-radius: 10px;
+    width:58%;
+    height: 100%;
+    margin-right: 2%;
+}
+
+.noticias-single h2{
+   font-size: 42px;
+   color: rgb(39, 39, 39);
+   margin: 10px 0;
+}
+
+.noticias-single span{
+    letter-spacing: 3.2px;
+    text-transform: uppercase;
+    font-size: 13px;
+    color: gray;
+    margin: 20px 0;
+    font-weight: bold;
+}
+
+.noticias-single p{
+    color: gray;
+    font-size: 15px;
+    margin-top: 15px;
+}
+
+.noticias-single h3{
+    color: gray;
+    font-size: 33px;
+    margin: 3PX 0;
+}
+
+@media screen and (max-width: 760px){
+    .noticias-single{
+        width: 100% !important;
+        margin-bottom: 20px;
+    }
+    .logo{text-align: center;}
+    .logo,
+    .form-search{width: 100%;}
+    .form-search{
+        text-align: center;      
+    }
+    .ultimas{
+    width: 100% !important;
+    flex-wrap: wrap !important;
+    }
+    .mais-lidas-noticias-single{
+
+    flex-wrap: wrap !important;
+}
+.title-destaque-descricao h2{
+    font-size: 40px ;
+}
+.title-destaque-descricao {
+        width: 50%;
+        font-size: 20px !important;
+        margin: 0;
+        color: rgb(255, 255, 255);
+}
+
+.mais-lidas,.ultimas{
+    margin-bottom: 10px !important;
+    width: 100% !important;
+}
+
+.box-ultimas-single{
+    width: 100% !important;
+    margin-right: 0 !important;
+}
+
+}
+
+
+@media screen and (max-width: 376px){
+    .logo,
+    .form-search{width: 100%;}
+    .form-search{
+        text-align: center; 
+        padding: 30px;     
+    }
+    .ultimas{
+    width: 100% !important;
+    flex-wrap: wrap !important;
+}
+.mais-lidas-noticias-single{
+    flex-wrap: wrap !important;
+}
+
+.title-destaque-descricao h2{
+    font-size: 8px !important;
+}
+.title-destaque-descricao {
+        width: 50%;
+        font-size: 7px !important;
+        margin: 0;
+        color: rgb(255, 255, 255);
+}
+.mais-lidas,.ultimas{
+    margin-bottom: 10px !important;
+    width: 100% !important;
+}
+
+.box-ultimas-single{
+    width: 100% !important;
+    margin-right: 0 !important;
+}
+
+}

@@ -1,0 +1,20 @@
+<%- include('partials/header.html') %> 
+
+<div style=" border: 1px solid black; border-top-right-radius: 12px; width: 80% !important; border-top-left-radius: 12px; text-align: center; margin: 20px 10%;" class="mais-lidas">
+                <h3><%= contagem %> resultados</h3>
+                <div class="mais-lidas-noticias">
+                    <% for(let i = 0; i < posts.length; i++) {
+                        console.log(posts[i].descricaoCurta) %>
+                        
+                    <div class="mais-lidas-noticias-single">
+                        <img src="<%= posts[i].imagem %>" alt="">
+                        <div class="texto-mais-lidas-single">
+                            
+                            <h4><%= posts[i].titulo %></h4>
+                            <p><%- posts[i].descricaoCurta %></p>
+                            <a href="<%= posts[i].slug %>">Saiba mais</a>
+                        </div>
+                        
+            </div>
+            <% } %>
+        </div>

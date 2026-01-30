@@ -1,0 +1,40 @@
+
+<%- include('partials/header.html') %> 
+<section class="noticias">
+    <div class="center">
+        <div class="noticias-single">
+            <h2><%= noticia.titulo  %></h2>
+            <div class="nome-autor">
+                <span>Por <%= noticia.autor  %></span>
+            </div>
+            <br/>
+            <div style="max-width: 100%;">
+                <img style="width: 50%;" src="<%= noticia.imagem  %>" alt="">
+            </div>
+            <br/>
+            <p><%- noticia.conteudo  %></p>
+        </div>
+        <div class="mais-lidas">
+                <h3>Mais lidas</h3>
+                 <% for(let i = 0; i < postsTop.length; i++) { %>
+                        <div class="mais-lidas-noticias">
+                            <div class="mais-lidas-noticias-single">
+                                <img src="<%= postsTop[i].imagem %>" alt="">
+                                <div class="texto-mais-lidas-single">
+                                <h2><%= postsTop[i].titulo %></h2>
+                                <p><%- postsTop[i].descricaoCurta %></p>
+                                <a href="<%= postsTop[i].slug %>">Saiba mais</a>
+                                <P><strong>Visualizações:</strong><%= postsTop[i].views %></P>
+                            </div>
+                        </div>
+                    <% } %>
+                   
+                    
+                   
+                </div>
+            </div>
+        </div>
+    </div>
+
+</section>
+<%- include('partials/footer.html') %>
