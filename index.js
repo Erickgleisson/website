@@ -9,7 +9,7 @@ const app = express();
 
 const Posts = require('./Post.js')
 
-mongoose.connect('mongodb+srv://root:root@cluster0.ud54xz5.mongodb.net/ErickNews?retryWrites=true&w=majority&appName=Cluster0').then(()=>{
+mongoose.connect('dados sensiveis').then(()=>{
     console.log('conectado com Sucesso!');
 }).catch((err) =>{
     console.log("Erro " + err.message);
